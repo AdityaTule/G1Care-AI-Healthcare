@@ -1,0 +1,3 @@
+{"expo":{"name":"G1Care","slug":"g1care","version":"1.0.0","orientation":"portrait","userInterfaceStyle":"automatic",
+"android":{"package":"com.g1care.app","permissions":["ACCESS_FINE_LOCATION","SEND_SMS"]},
+"plugins":[["expo-location",{"locationWhenInUsePermission":"G1Care uses your location for SOS and nearby care."}]]}}
